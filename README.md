@@ -29,7 +29,7 @@ How do multidimensional poverty indicators vary across countries and regions, an
 ### AI-Assisted Analytics
 - Microsoft Copilot
 - Apache Superset
-- Camel AI
+- Julius AI
 - AI-powered Research & Workflow Automation
 - VS Code Agents 
  
@@ -64,7 +64,7 @@ Key areas of focus included:
 - Building interactive visualizations
 - Designing dashboards for business reporting
 - Identifying trends and patterns through visual analytics
-- Improving data accessibility for decision-making
+- Improving data accessibility for decision-making and understanding
  
 ### Examples
  
