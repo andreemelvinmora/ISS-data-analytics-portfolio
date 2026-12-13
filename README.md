@@ -15,6 +15,7 @@ How do multidimensional poverty indicators vary across countries and regions, an
  
 ### Data Visualization & Reporting
 - Power BI
+- Data Modeling (Schema)
 - DAX (Data Analysis Expressions)
 - Interactive Dashboards
 - KPI Tracking
@@ -22,16 +23,19 @@ How do multidimensional poverty indicators vary across countries and regions, an
 ### Data Analysis & Cleaning
 - Python
 - Pandas
+- Numpy
+- Matplotlib
 - VS Code
 - Data Transformation
 - Exploratory Data Analysis (EDA)
  
 ### AI-Assisted Analytics
-- Microsoft Copilot
+- Claude Agents 
+- Prompt Engineering
 - Apache Superset
 - Julius AI
 - AI-powered Research & Workflow Automation
-- VS Code Agents 
+
  
 ### Version Control
 - Git
@@ -42,6 +46,8 @@ How do multidimensional poverty indicators vary across countries and regions, an
 ## Skills Demonstrated
  
 - Data Cleaning & Preparation
+- Data Modeling
+- ELT processes 
 - Data Visualization
 - Dashboard Development
 - Business Intelligence Reporting
