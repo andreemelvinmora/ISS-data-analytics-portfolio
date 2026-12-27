@@ -1,32 +1,28 @@
-Data Analytics & Business Intelligence Portfolio
+Global Multidimensional Poverty Analysis
 
-Overview
+Data Analytics | Python | Pandas | Power BI
 
-This repository showcases projects, tools, and skills developed through internship experience, academic coursework, and personal learning in data analytics and business intelligence.
+📌 Project Overview
 
-The work demonstrates how data can be transformed from raw information into actionable insights through data cleaning, analysis, visualization, business intelligence reporting, and AI-assisted workflows.
+This project examines global multidimensional poverty indicators across 100+ countries, exploring development disparities, poverty trends, and progress toward the United Nations Sustainable Development Goals (SDGs) by 2030.
 
-Research Question
-
-How do multidimensional poverty indicators vary across countries and regions, and which factors contribute most significantly to poverty levels?
-
-Project Overview
-
-This project examines global multidimensional poverty indicators across 100+ countries to explore development disparities, poverty trends, and progress toward the United Nations Sustainable Development Goals (SDGs) by 2030.
-
-Using Python, Pandas, and Power BI, thousands of records were cleaned, transformed, and prepared for analysis. The resulting datasets were used to develop interactive dashboards, track key indicators, and communicate findings through data visualization.
+Using Python, Pandas, and Power BI, thousands of records were cleaned, transformed, and prepared for analysis. The resulting datasets were used to develop interactive dashboards, track key performance indicators (KPIs), and communicate findings through data visualization.
 
 The project demonstrates an end-to-end data analytics workflow, from raw data preparation and transformation to analytical reporting and interactive business intelligence dashboards.
 
-Technologies & Tools
+🎯 Research Question
 
-Data Visualization & Reporting
+How do multidimensional poverty indicators vary across countries and regions, and which factors contribute most significantly to poverty levels?
+
+🛠️ Technologies & Tools
+
+Data Visualization & Business Intelligence
 
 Power BI
 
-Data Modeling (Schema)
-
 DAX (Data Analysis Expressions)
+
+Data Modeling & Schema Design
 
 Interactive Dashboards
 
@@ -42,7 +38,7 @@ NumPy
 
 Matplotlib
 
-VS Code
+Visual Studio Code
 
 Data Transformation
 
@@ -66,13 +62,13 @@ Git
 
 GitHub
 
-Skills Demonstrated
+💡 Skills Demonstrated
 
 Data Cleaning & Preparation
 
 Data Modeling
 
-ELT Processes
+ETL/ELT Processes
 
 Data Visualization
 
@@ -90,31 +86,31 @@ AI-Assisted Analytics
 
 Documentation & Project Management
 
-Project Scope & Data Processing
+📊 Project Scope & Data Processing
 
-The project involved working with thousands of records across 100+ countries, examining multidimensional poverty indicators and global development patterns.
+The project involved processing thousands of records across 100+ countries, examining multidimensional poverty indicators and global development patterns.
 
-Key data preparation activities included:
+Data Preparation Workflow
 
-Importing and processing raw datasets
+Imported and processed raw datasets
 
-Identifying missing and inconsistent values
+Identified missing and inconsistent values
 
-Cleaning and standardizing development indicators
+Cleaned and standardized development indicators
 
-Removing duplicates and restructuring datasets
+Removed duplicates and restructured datasets
 
-Transforming data into analysis-ready formats
+Transformed data into analysis-ready formats
 
-Preparing structured datasets for Power BI integration
+Prepared structured datasets for Power BI integration
 
-Supporting cross-country comparisons and trend analysis
+Supported cross-country comparisons and trend analysis
 
-Python & Data Analysis
+🐍 Python & Data Analysis
 
-Python was used within VS Code to clean, transform, and prepare datasets for analysis.
+Python was used within Visual Studio Code to clean, transform, and prepare datasets for analysis.
 
-Using Pandas and other analytical libraries, common workflows included:
+Using Pandas and other analytical libraries, the data preparation workflow included:
 
 Importing and validating datasets
 
@@ -124,11 +120,11 @@ Standardizing data formats
 
 Removing duplicates
 
-Restructuring data for visualization
+Restructuring datasets for visualization
 
 Exploring patterns and trends
 
-Libraries
+Python Libraries
 
 Pandas
 
@@ -136,23 +132,23 @@ NumPy
 
 Matplotlib
 
-Power BI Dashboard Development
+📈 Power BI Dashboard Development
 
 Power BI was used to transform prepared datasets into interactive dashboards and visual reports.
 
-Key areas of focus included:
+Dashboard Development Activities
 
-Creating calculated measures using DAX
+Created calculated measures using DAX
 
-Developing KPI metrics and performance indicators
+Developed KPI metrics and performance indicators
 
-Building interactive visualizations
+Built interactive visualizations
 
-Designing dashboards for analytical reporting
+Designed dashboards for analytical reporting
 
-Identifying trends and patterns through visual analytics
+Identified trends and patterns through visual analytics
 
-Improving data accessibility for analysis and decision-making
+Improved data accessibility for analysis and decision-making
 
 Dashboard Features
 
@@ -172,9 +168,9 @@ Dashboard Preview
 
 
 
-Key Findings & Analytical Insights
+🔍 Key Findings & Analytical Insights
 
-The analysis identified several important patterns in multidimensional poverty indicators across countries, demographic groups, and geographic locations.
+The analysis revealed several important patterns in multidimensional poverty indicators across countries, demographic groups, and geographic locations.
 
 1. Country-Level Poverty Trends (2014–2024)
 
@@ -182,7 +178,7 @@ Historical trend analysis revealed varying poverty trajectories across countries
 
 Some countries demonstrated improvements in poverty indicators, while others experienced periods of stagnation, fluctuations, or worsening conditions.
 
-The differences in country-level trends highlight the uneven pace of global progress in addressing multidimensional poverty.
+These differences highlight the uneven pace of global progress in addressing multidimensional poverty.
 
 2. Differences Across Countries
 
@@ -196,17 +192,17 @@ Country-level comparisons illustrated significant disparities in poverty outcome
 
 Comparisons between male and female categories showed relatively similar average poverty rates in the displayed dashboard.
 
-The analysis provided an additional perspective on how poverty indicators vary across demographic groups.
+Gender-based analysis provided an additional perspective on how poverty indicators vary across demographic groups.
 
-Gender-based filtering allows further exploration of differences in poverty outcomes.
+Interactive filtering allows further exploration of differences between male and female populations.
 
 4. Geographic Differences in Poverty
 
 The dashboard compared poverty indicators across rural, urban, and all-area categories.
 
-These comparisons provided insight into geographic variations in poverty conditions and the importance of considering living environments when evaluating development outcomes.
+These comparisons provided insight into geographic variations in poverty conditions.
 
-Geographic filtering allows stakeholders to explore differences between rural and urban populations.
+The analysis highlights the importance of considering living environments when evaluating multidimensional poverty.
 
 5. Global Development Progress & SDG 2030 Goals
 
@@ -214,11 +210,11 @@ The varying country-level poverty trends suggest that progress toward reducing m
 
 Some countries have demonstrated improvements, while others have experienced limited progress or worsening indicators.
 
-The findings highlight the importance of continued international attention, investment, and resource mobilization to accelerate progress toward the United Nations Sustainable Development Goal 1 (No Poverty) by 2030.
+The findings highlight the importance of continued international attention, investment, and resource mobilization to accelerate progress toward United Nations Sustainable Development Goal 1 (No Poverty) by 2030.
 
-Overall, the analysis emphasizes the need for continued efforts, increased awareness, and sustained funding initiatives to address global poverty challenges and support long-term development objectives.
+Overall Finding: Current country-level trends suggest that achieving the 2030 poverty reduction targets remains a significant challenge. Continued funding, international collaboration, and increased attention are important to accelerate progress toward ending poverty.
 
-Project Takeaways
+🚀 Project Takeaways
 
 This project strengthened practical experience in:
 
@@ -230,18 +226,38 @@ Developing interactive Power BI dashboards and KPI visualizations
 
 Comparing historical trends and identifying development disparities
 
-Translating complex data into meaningful analytical insights
+Translating complex datasets into meaningful analytical insights
 
 Communicating findings through data visualization and reporting
 
-The project demonstrates how data analytics and business intelligence tools can help transform complex datasets into accessible insights that support evidence-based decision-making.
+The project demonstrates how data analytics and business intelligence tools can transform complex datasets into accessible insights that support evidence-based decision-making.
 
-Repository Contents
+📁 Repository Contents
 
-Cleaned UNDP Dataset Script: Python workflow used for dataset preparation and cleaning.
+File / Folder
 
-Uncleaned UNDP Dataset: Original dataset used for analysis.
+Description
 
-Multidimensional Poverty Dashboard: Power BI dashboard screenshot displaying key indicators and analytical visualizations.
+Cleaned UNDP Dataset Script
 
-README.md: Project documentation, methodology, tools, and analytical findings.
+Python workflow used for dataset preparation and cleaning
+
+Uncleaned UNDP Dataset
+
+Original dataset used for analysis
+
+Multidimensional Poverty Dashboard
+
+Power BI dashboard screenshot
+
+README.md
+
+Project documentation, methodology, tools, and analytical findings
+
+📌 Conclusion
+
+This project demonstrates the application of data analytics and business intelligence techniques to explore global multidimensional poverty.
+
+By combining Python-based data preparation with Power BI dashboard development, the analysis provides an interactive approach to understanding country-level disparities, demographic comparisons, and global development trends.
+
+Technologies: Python | Pandas | NumPy | Power BI | DAX | GitHub
