@@ -1,6 +1,6 @@
 Global Multidimensional Poverty Analysis
 
-Data Analytics | Python | Pandas | Power BI
+Data Analytics | Python | Pandas | Power BI | AI
 
 📌 Project Overview
 
